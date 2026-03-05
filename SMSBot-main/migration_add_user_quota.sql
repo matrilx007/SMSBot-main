@@ -1,0 +1,2 @@
+-- 为用户表添加额度字段
+ALTER TABLE users ADD COLUMN quota INT DEFAULT 0 NOT NULL;

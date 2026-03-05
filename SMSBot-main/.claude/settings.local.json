@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from models.models import ProxyPool; print(''ProxyPool model imported successfully'')\")",
+      "Bash(python -c \"from models.models import ProxyPool; from api.proxy_pools import proxy_pools_bp; print(''Proxy pool API imports successful'')\")",
+      "Bash(dir)",
+      "Bash(python:*)",
+      "Bash(curl:*)",
+      "Bash(dir api)",
+      "Bash(dir models)",
+      "Bash(dir sdk)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
